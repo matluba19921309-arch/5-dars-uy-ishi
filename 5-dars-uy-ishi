@@ -1,0 +1,59 @@
+index.html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="container">
+          <ul>
+            <li>
+              <img class="foiz-img" src="./img/Group 1 (1).svg" alt="" />
+              <img class="phone-img" src="./img/iPhone 15 Pro.png" alt="" />
+              <div class="li-box">
+                <p class="li-desc">Electronics</p>
+                <h3>iPhone 15 Pro</h3>
+                <p class="li-desc-2">
+                  Latest iPhone with advanced camera system and A17 Pro chip
+                </p>
+                <p class="li-desc-3">$999.99</p>
+                <button>Add to Cart</button>
+              </div>
+            </li>
+            <li>
+              <img class="foiz-img" src="./img/Group 1 (1).svg" alt="" />
+              <img class="phone-img" src="./img/Sony WH-1000XM4.png" alt="" />
+              <div class="li-box">
+                <p class="li-desc">Audio</p>
+                <h3>Sony WH-1000XM4</h3>
+                <p class="li-desc-2">
+                  Premium noise-canceling wireless headphones
+                </p>
+                <p class="li-desc-3">$349.99</p>
+                <button>Add to Cart</button>
+              </div>
+            </li>
+            <li>
+              <img class="foiz-img" src="./img/Group 1 (1).svg" alt="" />
+              <img class="phone-img" src="./img/MacBook Pro 16_.png" alt="" />
+              <div class="li-box">
+                <p class="li-desc">Computers</p>
+                <h3>MacBook Pro 16"</h3>
+                <p class="li-desc-2">
+                  Powerful laptop for professionals with M3 Pro chip
+                </p>
+                <p class="li-desc-3">$2399.99</p>
+                <button>Add to Cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
